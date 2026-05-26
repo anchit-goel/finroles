@@ -1,0 +1,33 @@
+:root {
+  /* Colors */
+  --void: #ffffff;        /* ultra-premium pure white background */
+  --carbon: #f9fafb;      /* high-grade light card/surface */
+  --graphite: #e5e7eb;    /* light gray borders, panels */
+  --smoke: #4b5563;       /* secondary text */
+  --mist: #1f2937;        /* body text */
+  --ghost: #111827;       /* primary text */
+  --gold: #0052cc;        /* primary accent: premium finance blue */
+  --gold-glow: #0066f5;   /* hover accent: bright finance blue */
+  --signal: #0052cc;      /* blue live active indicator */
+  --danger: #ef4444;      /* red for alert/error */
+
+  /* Semantic Typography */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", Courier, monospace;
+  --font-body: "DM Sans", system-ui, sans-serif;
+
+  /* Layout and Borders */
+  --border-width: 1px;
+  --border-luxury: var(--border-width) solid var(--graphite);
+
+  /* Shadows */
+  --shadow-subtle: 0 10px 30px rgba(0, 0, 0, 0.04);
+  --shadow-gold-soft: 0 0 40px rgba(0, 0, 0, 0.02);
+  --shadow-gold-intense: 0 0 50px rgba(0, 0, 0, 0.05);
+  --shadow-teal-pulse: 0 0 15px rgba(0, 0, 0, 0.1);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-luxury: all 0.6s var(--ease-out-expo);
+  --transition-fast: all 0.3s var(--ease-out-expo);
+}
